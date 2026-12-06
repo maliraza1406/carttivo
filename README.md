@@ -43,7 +43,7 @@ src/
 ## Getting started
 
 ```bash
-git clone https://github.com/Muhammad-Ali-16/carttivo.git
+git clone https://github.com/maliraza1406/carttivo.git
 cd carttivo
 npm install
 npm run dev
